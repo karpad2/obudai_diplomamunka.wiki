@@ -1,0 +1,2 @@
+# Start progress 
+meghívja az alkalmazás kezdetét, majd ezáltal az alkalmazás elkezdi az idő számlálást. Ezért azért van betéve az alkalmazásba. Mert, ha a felhasználó szükségesnek tartja a szobát Automatizációval incializálni, pl. a reléket behúzatni(stb). Ezért szükséges Start progress meghívása.
